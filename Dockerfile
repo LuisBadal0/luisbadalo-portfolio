@@ -1,4 +1,4 @@
-FROM node:22-alpine
+FROM node:25-alpine
 LABEL org.opencontainers.image.title="luisbadalo-portfolio" \
       org.opencontainers.image.description="Static portfolio for Luís Badalo" \
       org.opencontainers.image.source="https://github.com/LuisBadal0/luisbadalo-portfolio"
