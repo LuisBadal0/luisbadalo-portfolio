@@ -9,7 +9,9 @@ coverage/
 dist/
 tmp/
 .opencode/
-.claude/
+.claude/*
+!.claude/settings.json
+!.claude/hooks/
 .vscode/
 .idea/
 *.log
