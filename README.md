@@ -24,6 +24,7 @@ Live: **https://luisbadal0.github.io/luisbadalo-portfolio/**
 npm run dev      # starts server with auto-restart (node --watch)
 npm start        # plain start
 npm run check    # syntax-check server.js and client scripts
+node .github/scripts/check-csp.js   # CSP hash matches the inline script
 ```
 
 Then open http://localhost:3000 — or http://localhost:3000/luisbadalo-portfolio/ to mirror the GitHub Pages path (the 404 page links there).
@@ -64,7 +65,9 @@ humans.txt                  — team & colophon
 .well-known/security.txt    — security contact at the project path
 server.js                   — optional static server (hardened)
 Dockerfile                  — node:22-alpine, healthcheck on /health
-.github/workflows/ci.yml    — syntax check on push/PR
+.github/workflows/ci.yml    — syntax, CSP hash and agent hook checks on push/PR
+.github/scripts/check-csp.js — CSP hash must match the inline script
+.claude/, .codex/           — agent settings and hooks (AGENTS.md has the rules)
 ```
 
 ## Security headers (server)
