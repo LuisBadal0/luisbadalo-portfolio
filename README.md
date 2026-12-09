@@ -12,7 +12,8 @@ Live: **https://luisbadal0.github.io/luisbadalo-portfolio/**
 - Scroll-reveal animations (respects `prefers-reduced-motion`)
 - Sticky nav with active-section highlighting and accessible mobile menu
 - "whoami" terminal easter egg — type `whoami` anywhere or hit Send in the contact console
-- Embedded schema.org `Person` structured data
+- Personal projects section (LubaTV, Room AC Control for hOn, BoomPilot, Mi Box Calm Home) linking each repository and its latest release
+- Embedded schema.org structured data: the `Person` and each personal project as `SoftwareSourceCode`
 - Open Graph + Twitter card metadata and `color-scheme` support
 - Custom 404 page, `robots.txt`, `sitemap.xml`, `site.webmanifest`, `humans.txt`, `security.txt`
 - Preload for critical CSS and LCP image, `author` link
@@ -55,6 +56,7 @@ assets/css/styles.css       — warm paper + ink theme, responsive, print styles
 assets/js/script.js         — nav, scroll, reveal, theme, whoami console
 assets/js/i18n.js           — EN/PT-PT strings, persistence, CV link switching
 assets/img/                 — favicon, apple-touch-icon, og-card, portrait
+assets/img/projects/        — project screenshots, copied unchanged from each project's repository (sample data only)
 cv/                         — downloadable résumé PDFs (EN + PT)
 404.html                    — standalone 404 (no external deps)
 robots.txt                  — project-path sitemap reference
