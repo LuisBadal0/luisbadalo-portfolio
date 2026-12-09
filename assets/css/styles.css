@@ -974,7 +974,21 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
   .about__side { grid-area: facts; }
 }
 
-/* Credentials */
+/* Certifications and courses, closing the Skills section */
+.cred-strip {
+  margin-top: 1rem;
+  padding: 1.4rem 1.3rem 1.3rem;
+  background: var(--bg-2);
+  border-radius: var(--radius);
+}
+
+.cred-strip__title {
+  margin: 0 0 1rem;
+  font-family: var(--serif);
+  font-size: 1.45rem;
+  letter-spacing: -0.03em;
+}
+
 .cred-row {
   display: grid;
   gap: 0.85rem;
@@ -1234,6 +1248,8 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 }
 
 @media (max-width: 760px) {
+  .section { padding-block: 3.5rem; }
+
   .header-cta { display: none; }
 
   .hero__facts { grid-template-columns: 1fr; }
