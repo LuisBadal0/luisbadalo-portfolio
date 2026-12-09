@@ -52,7 +52,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Sora:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=1.5.1">
+  <link rel="stylesheet" href="assets/css/styles.css?v=1.6.0">
 
   <script type="application/ld+json">
   {
@@ -143,7 +143,6 @@
           <span aria-hidden="true"></span><span aria-hidden="true"></span>
         </button>
         <ul class="nav__list" id="nav-menu">
-          <li><a href="#work" data-i18n="nav.work">Work</a></li>
           <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
           <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
           <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
@@ -182,7 +181,7 @@
       </p>
 
       <div class="hero__actions">
-        <a class="btn btn--solid" href="#work" data-i18n="hero.ctaWork">See selected work</a>
+        <a class="btn btn--solid" href="#experience" data-i18n="hero.ctaWork">See selected work</a>
         <a class="btn btn--ghost" href="mailto:luismbbadalo@gmail.com" data-i18n="hero.ctaTalk">Start a conversation</a>
         <a class="btn btn--ghost" href="cv/luis_badalo_cv_EN.pdf" download data-i18n="hero.ctaCv">Download CV</a>
       </div>
@@ -203,69 +202,11 @@
       </dl>
     </section>
 
-    <section class="section work" id="work" aria-labelledby="work-title">
-      <div class="section__head">
-        <p class="eyebrow" data-i18n="work.eyebrow">01 — Selected work</p>
-        <h2 id="work-title" data-i18n="work.title">Systems that had to agree.</h2>
-        <p class="section__intro" data-i18n="work.intro">Named programmes from the CV — retail operations at scale, then banking integrations. No case-study theatre, just the work.</p>
-      </div>
-
-      <article class="case case--featured reveal">
-        <div class="case__index">01</div>
-        <div class="case__body">
-          <p class="case__kicker" data-i18n="work.case1.kicker">Glintt Global · Lisbon · Feb 2025 — Present</p>
-          <h3 data-i18n="work.case1.title">Banking APIs for Banco CTT</h3>
-          <p data-i18n="work.case1.body">End-to-end MuleSoft work for a Portuguese bank: design the contract, implement the flow, then keep it alive in production.</p>
-          <ul>
-            <li data-i18n="work.case1.l1">API design in RAML via Design Center</li>
-            <li data-i18n="work.case1.l2">Implementation in Anypoint Studio</li>
-            <li data-i18n="work.case1.l3">Governance through API Manager and Runtime Manager</li>
-            <li data-i18n="work.case1.l4">SQL Server procedures and functions behind the integrations</li>
-            <li data-i18n="work.case1.l5">CI/CD on Azure DevOps, delivered in Agile teams</li>
-          </ul>
-        </div>
-        <aside class="case__aside">
-          <p class="case__tag" data-i18n="work.case1.tag1">Integration</p>
-          <p class="case__tag">MuleSoft</p>
-          <p class="case__tag" data-i18n="work.case1.tag3">Banking</p>
-          <p class="case__note" data-i18n="work.case1.note">Current focus. The whole Anypoint lifecycle, not just the happy-path demo.</p>
-        </aside>
-      </article>
-
-      <div class="case-grid">
-        <article class="case reveal">
-          <div class="case__index">02</div>
-          <p class="case__kicker" data-i18n="work.case2.kicker">Softinsa · IKEA spaces · 2020 — 2022</p>
-          <h3>Kiddyland</h3>
-          <p data-i18n="work.case2.body">Check-in and check-out for children in IKEA spaces across countries. Backend, cloud, and the pipelines that made new environments boring — in a good way.</p>
-          <ul>
-            <li data-i18n="work.case2.l1">Backend services and multi-environment CI/CD on Azure DevOps</li>
-            <li data-i18n="work.case2.l2">Pre-production on Azure App Services, Storage, Logic Apps, Function Apps</li>
-            <li data-i18n="work.case2.l3">SQL Server for application data; TLS certificates in Azure</li>
-            <li data-i18n="work.case2.l4">Jira, Black Duck, and Polaris in the delivery path</li>
-          </ul>
-        </article>
-
-        <article class="case reveal">
-          <div class="case__index">03</div>
-          <p class="case__kicker" data-i18n="work.case3.kicker">Softinsa · IKEA stores · 2020 — 2022</p>
-          <h3>MobileAuditing</h3>
-          <p data-i18n="work.case3.body">A store-audit companion used across IKEA countries. Same discipline as Kiddyland, different data shape: stores, audits, documents.</p>
-          <ul>
-            <li data-i18n="work.case3.l1">Backend development and Azure DevOps pipelines</li>
-            <li data-i18n="work.case3.l2">Pre-production environments and deployment support</li>
-            <li>Azure App Services and Storage Accounts</li>
-            <li data-i18n="work.case3.l4">MongoDB for stores, audits, and documentation</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
     <section class="section experience" id="experience" aria-labelledby="exp-title">
       <div class="section__head section__head--light">
-        <p class="eyebrow" data-i18n="exp.eyebrow">02 — Experience</p>
+        <p class="eyebrow" data-i18n="exp.eyebrow">01 — Experience</p>
         <h2 id="exp-title" data-i18n="exp.title">A short flow, two processors.</h2>
-        <p class="section__intro" data-i18n="exp.intro">Reverse chronological, the way a recruiter actually scans it. Titles and employers as written.</p>
+        <p class="section__intro" data-i18n="exp.intro">Reverse chronological, the way a recruiter actually scans it: each role with the programmes it delivered. Titles and employers as written.</p>
       </div>
 
       <ol class="timeline">
@@ -278,7 +219,27 @@
           <div class="timeline__card">
             <h3 data-i18n="exp.t1.title">Middleware Consultant</h3>
             <p class="timeline__org" data-i18n="exp.t1.org">Glintt Global · assignment at Banco CTT</p>
-            <p data-i18n="exp.t1.body">MuleSoft-based integration and API development for banking and business processes. Comfortable across the full lifecycle: RAML, Anypoint Studio, API Manager, Runtime Manager. SQL Server when the payload has to land somewhere durable. Azure DevOps for the path to runtime. Agile, with both engineering and business in the room.</p>
+
+            <article class="programme programme--featured">
+              <div class="programme__body">
+                <p class="programme__kicker" data-i18n="exp.p1.kicker">Current programme</p>
+                <h4 data-i18n="exp.p1.title">Banking APIs for Banco CTT</h4>
+                <p data-i18n="exp.p1.body">End-to-end MuleSoft work for a Portuguese bank: design the contract, implement the flow, then keep it alive in production.</p>
+                <ul>
+                  <li data-i18n="exp.p1.l1">API design in RAML via Design Center</li>
+                  <li data-i18n="exp.p1.l2">Implementation in Anypoint Studio</li>
+                  <li data-i18n="exp.p1.l3">Governance through API Manager and Runtime Manager</li>
+                  <li data-i18n="exp.p1.l4">SQL Server procedures and functions behind the integrations</li>
+                  <li data-i18n="exp.p1.l5">CI/CD on Azure DevOps, delivered in Agile teams</li>
+                </ul>
+              </div>
+              <div class="programme__aside">
+                <p class="programme__tag" data-i18n="exp.p1.tag1">Integration</p>
+                <p class="programme__tag">MuleSoft</p>
+                <p class="programme__tag" data-i18n="exp.p1.tag3">Banking</p>
+                <p class="programme__note" data-i18n="exp.p1.note">Current focus. The whole Anypoint lifecycle, not just the happy-path demo.</p>
+              </div>
+            </article>
           </div>
         </li>
         <li class="timeline__item reveal">
@@ -290,7 +251,32 @@
           <div class="timeline__card">
             <h3>Full Stack Developer</h3>
             <p class="timeline__org">Softinsa</p>
-            <p data-i18n="exp.t2.body">Two production programmes — Kiddyland and MobileAuditing — spanning backend development, Azure infrastructure, and CI/CD. App Services, Storage, Logic Apps, Function Apps, SQL and MongoDB, TLS, plus the unglamorous glue of Jira and security scanning.</p>
+
+            <div class="programmes">
+              <article class="programme">
+                <p class="programme__kicker" data-i18n="exp.p2.kicker">IKEA spaces</p>
+                <h4>Kiddyland</h4>
+                <p data-i18n="exp.p2.body">Check-in and check-out for children in IKEA spaces across countries. Backend, cloud, and the pipelines that made new environments boring — in a good way.</p>
+                <ul>
+                  <li data-i18n="exp.p2.l1">Backend services and multi-environment CI/CD on Azure DevOps</li>
+                  <li data-i18n="exp.p2.l2">Pre-production on Azure App Services, Storage, Logic Apps, Function Apps</li>
+                  <li data-i18n="exp.p2.l3">SQL Server for application data; TLS certificates in Azure</li>
+                  <li data-i18n="exp.p2.l4">Jira, Black Duck, and Polaris in the delivery path</li>
+                </ul>
+              </article>
+
+              <article class="programme">
+                <p class="programme__kicker" data-i18n="exp.p3.kicker">IKEA stores</p>
+                <h4>MobileAuditing</h4>
+                <p data-i18n="exp.p3.body">A store-audit companion used across IKEA countries. Same discipline as Kiddyland, different data shape: stores, audits, documents.</p>
+                <ul>
+                  <li data-i18n="exp.p3.l1">Backend development and Azure DevOps pipelines</li>
+                  <li data-i18n="exp.p3.l2">Pre-production environments and deployment support</li>
+                  <li>Azure App Services and Storage Accounts</li>
+                  <li data-i18n="exp.p3.l4">MongoDB for stores, audits, and documentation</li>
+                </ul>
+              </article>
+            </div>
           </div>
         </li>
       </ol>
@@ -298,7 +284,7 @@
 
     <section class="section projects" id="projects" aria-labelledby="projects-title">
       <div class="section__head">
-        <p class="eyebrow" data-i18n="projects.eyebrow">03 — Personal projects</p>
+        <p class="eyebrow" data-i18n="projects.eyebrow">02 — Personal projects</p>
         <h2 id="projects-title" data-i18n="projects.title">Built on my own time.</h2>
         <p class="section__intro" data-i18n="projects.intro">Outside client work, I design, build and ship tools of my own. All four are open source, with their code and releases on GitHub.</p>
       </div>
@@ -393,7 +379,7 @@
 
     <section class="section skills" id="skills" aria-labelledby="skills-title">
       <div class="section__head">
-        <p class="eyebrow" data-i18n="skills.eyebrow">04 — Skills</p>
+        <p class="eyebrow" data-i18n="skills.eyebrow">03 — Skills</p>
         <h2 id="skills-title" data-i18n="skills.title">Tools I actually use.</h2>
         <p class="section__intro" data-i18n="skills.intro">Grouped the way the work groups them. No percentage bars. Certification sits with the platform it belongs to.</p>
       </div>
@@ -442,7 +428,7 @@
     <section class="section about" id="about" aria-labelledby="about-title">
       <div class="about__grid">
         <div class="section__head">
-          <p class="eyebrow" data-i18n="about.eyebrow">05 — About</p>
+          <p class="eyebrow" data-i18n="about.eyebrow">04 — About</p>
           <h2 id="about-title" data-i18n="about.title">A connector by trade.</h2>
         </div>
         <div class="about__copy reveal">
@@ -478,7 +464,7 @@
 
     <section class="section credentials" id="credentials" aria-labelledby="cred-title">
       <div class="section__head">
-        <p class="eyebrow" data-i18n="cred.eyebrow">06 — Proof</p>
+        <p class="eyebrow" data-i18n="cred.eyebrow">05 — Proof</p>
         <h2 id="cred-title" data-i18n="cred.title">On the record.</h2>
       </div>
       <div class="cred-row">
@@ -502,7 +488,7 @@
 
     <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="section__head section__head--light">
-        <p class="eyebrow" data-i18n="contact.eyebrow">07 — Contact</p>
+        <p class="eyebrow" data-i18n="contact.eyebrow">06 — Contact</p>
         <h2 id="contact-title" data-i18n="contact.title">If your systems need a diplomat.</h2>
         <p class="section__intro" data-i18n="contact.intro">Recruiters, engineering leads, former colleagues — the inbox is the shortest route.</p>
       </div>
@@ -535,7 +521,7 @@
     <p data-i18n="egg">Five clicks on the mark. You found the other endpoint.</p>
   </div>
 
-  <script defer src="assets/js/script.js?v=1.5.1"></script>
-  <script defer src="assets/js/i18n.js?v=1.5.1"></script>
+  <script defer src="assets/js/script.js?v=1.6.0"></script>
+  <script defer src="assets/js/i18n.js?v=1.6.0"></script>
 </body>
 </html>
