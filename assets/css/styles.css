@@ -659,6 +659,8 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 .timeline__when {
   display: flex;
   flex-wrap: wrap;
+  /* The column stretches to the card's height; keep the wrapped lines together at the top. */
+  align-content: flex-start;
   gap: 0.55rem 1rem;
   font-size: 0.8rem;
   letter-spacing: 0.06em;
