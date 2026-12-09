@@ -528,7 +528,8 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 
 .case--featured .case__index { color: #e08a6a; }
 
-.case__kicker {
+.case__kicker,
+.project__kicker {
   margin: 0 0 0.45rem;
   font-size: 0.78rem;
   letter-spacing: 0.04em;
@@ -692,6 +693,107 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
     gap: 2rem;
   }
 }
+
+/* Projects */
+.project-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 860px) {
+  .project-grid { grid-template-columns: 1fr 1fr; }
+}
+
+.project {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+/* Screenshots come in portrait and landscape: each sits whole, centred on a
+   fixed-ratio backdrop, so the cards line up without cropping anything. */
+.project__media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background: var(--bg-2);
+  border-bottom: 1px solid var(--line);
+}
+
+.project__media img {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: auto;
+  height: auto;
+  max-width: calc(100% - 2.5rem);
+  max-height: calc(100% - 2.5rem);
+  border-radius: 10px;
+  box-shadow: 0 14px 30px -18px rgba(22, 18, 14, 0.55);
+}
+
+.project__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.5rem 1.5rem 1.4rem;
+}
+
+.project h3 {
+  margin: 0 0 0.65rem;
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 2.6vw, 1.9rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.project__body > p { margin: 0 0 1rem; }
+
+.project__stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.project__stack li {
+  padding: 0.22rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.project__body > .project__note {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.project__body > .project__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.4rem;
+  margin: auto 0 0;
+  padding-top: 0.25rem;
+}
+
+.project__links a {
+  padding: 0.4rem 0 0.15rem;
+  color: var(--ink);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1.5px solid var(--terracotta);
+}
+
+.project__links a:hover { color: var(--terracotta-ink); }
 
 /* Skills */
 .skill-board {
@@ -1136,7 +1238,8 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
   body::before { display: none; }
   a { color: #000; text-decoration: underline; }
   .section, .hero { padding: 1rem 0; }
-  .case, .skill-group, .about__facts, .cred { break-inside: avoid; border-color: #ccc; }
+  .case, .project, .skill-group, .about__facts, .cred { break-inside: avoid; border-color: #ccc; }
+  .project__media { display: none; }
   .experience, .contact { background: #fff; color: #000; }
   .experience .section__head--light h2,
   .experience .section__head--light .section__intro,

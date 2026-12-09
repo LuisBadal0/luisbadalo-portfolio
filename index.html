@@ -52,26 +52,67 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Sora:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=1.4.2">
+  <link rel="stylesheet" href="assets/css/styles.css?v=1.5.0">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Luís Badalo",
-    "jobTitle": "Middleware Consultant",
-    "description": "Middleware consultant and Salesforce Certified MuleSoft Developer I, focused on API development, system integration, and CI/CD.",
-    "email": "mailto:luismbbadalo@gmail.com",
-    "nationality": "Portuguese",
-    "address": { "@type": "PostalAddress", "addressCountry": "PT" },
-    "sameAs": [
-      "https://www.linkedin.com/in/luis-badalo/",
-      "https://github.com/LuisBadal0/",
-      "https://www.salesforce.com/trailblazer/jsw9u21smkwrt6upxx"
-    ],
-    "knowsAbout": ["MuleSoft", "API development", "System integration", "Azure DevOps", "CI/CD", "SQL Server"],
-    "worksFor": { "@type": "Organization", "name": "Glintt Global" },
-    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Instituto Politécnico de Tomar" }
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://luisbadal0.github.io/luisbadalo-portfolio/#person",
+        "name": "Luís Badalo",
+        "jobTitle": "Middleware Consultant",
+        "description": "Middleware consultant and Salesforce Certified MuleSoft Developer I, focused on API development, system integration, and CI/CD.",
+        "email": "mailto:luismbbadalo@gmail.com",
+        "nationality": "Portuguese",
+        "address": { "@type": "PostalAddress", "addressCountry": "PT" },
+        "sameAs": [
+          "https://www.linkedin.com/in/luis-badalo/",
+          "https://github.com/LuisBadal0/",
+          "https://www.salesforce.com/trailblazer/jsw9u21smkwrt6upxx"
+        ],
+        "knowsAbout": ["MuleSoft", "API development", "System integration", "Azure DevOps", "CI/CD", "SQL Server"],
+        "worksFor": { "@type": "Organization", "name": "Glintt Global" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Instituto Politécnico de Tomar" }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "LubaTV",
+        "description": "Fast, keyboard-friendly desktop IPTV player for Windows and Linux, built with Tauri, Rust and Angular.",
+        "codeRepository": "https://github.com/LuisBadal0/LubaTV",
+        "programmingLanguage": ["Rust", "TypeScript"],
+        "license": "https://spdx.org/licenses/GPL-2.0.html",
+        "author": { "@id": "https://luisbadal0.github.io/luisbadalo-portfolio/#person" }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "Room AC Control for hOn",
+        "description": "Independent Windows air-conditioner controller for hOn accounts, with encrypted sign-in and signed in-app updates.",
+        "codeRepository": "https://github.com/LuisBadal0/room-ac-control-hon",
+        "programmingLanguage": "Python",
+        "license": "https://spdx.org/licenses/MIT.html",
+        "author": { "@id": "https://luisbadal0.github.io/luisbadalo-portfolio/#person" }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "BoomPilot",
+        "description": "Firefox extension to boost, mute and manage per-tab volume.",
+        "codeRepository": "https://github.com/LuisBadal0/BoomPilot",
+        "programmingLanguage": "JavaScript",
+        "license": "https://spdx.org/licenses/MIT.html",
+        "author": { "@id": "https://luisbadal0.github.io/luisbadalo-portfolio/#person" }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "Mi Box Calm Home",
+        "description": "Minimal Android TV launcher for the Xiaomi Mi Box, with a reversible setup script.",
+        "codeRepository": "https://github.com/LuisBadal0/mi-box-calm-home",
+        "programmingLanguage": ["Java", "PowerShell"],
+        "license": "https://spdx.org/licenses/MIT.html",
+        "author": { "@id": "https://luisbadal0.github.io/luisbadalo-portfolio/#person" }
+      }
+    ]
   }
   </script>
 </head>
@@ -104,6 +145,7 @@
         <ul class="nav__list" id="nav-menu">
           <li><a href="#work" data-i18n="nav.work">Work</a></li>
           <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
           <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
           <li><a href="#about" data-i18n="nav.about">About</a></li>
           <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
@@ -254,9 +296,104 @@
       </ol>
     </section>
 
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="section__head">
+        <p class="eyebrow" data-i18n="projects.eyebrow">03 — Personal projects</p>
+        <h2 id="projects-title" data-i18n="projects.title">Built on my own time.</h2>
+        <p class="section__intro" data-i18n="projects.intro">Outside client work, I design, build and ship tools of my own. All four are open source, with their code and releases on GitHub.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project reveal">
+          <div class="project__media">
+            <img src="assets/img/projects/lubatv-home.png" alt="LubaTV home screen: a sidebar, Continue watching and a grid of sample channels." data-i18n-attr="alt:projects.lubatv.alt" width="1100" height="720" loading="lazy" decoding="async">
+          </div>
+          <div class="project__body">
+            <p class="project__kicker" data-i18n="projects.lubatv.kicker">Desktop app · Windows &amp; Linux · GPL-2.0</p>
+            <h3>LubaTV</h3>
+            <p data-i18n="projects.lubatv.body">A fast, keyboard-friendly IPTV player: M3U playlists and Xtream accounts, live TV, movies and series, a TV guide, catch-up, recording and re-streaming, with mpv doing the playback. Ships Windows installers with signed in-app updates, plus .deb and .rpm packages. It started as a fork and is now developed independently.</p>
+            <ul class="project__stack" aria-label="Built with" data-i18n-attr="aria-label:projects.stackLabel">
+              <li>Angular</li>
+              <li>Rust</li>
+              <li>Tauri</li>
+              <li>mpv</li>
+            </ul>
+            <p class="project__links">
+              <a href="https://github.com/LuisBadal0/LubaTV" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.source">Source on GitHub</span><span class="sr-only"> (LubaTV)</span></a>
+              <a href="https://github.com/LuisBadal0/LubaTV/releases/latest" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.release">Latest release</span><span class="sr-only"> (LubaTV)</span></a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__media">
+            <img src="assets/img/projects/room-ac-control-dashboard.png" alt="Room AC Control dashboard: a fictional living room cooling to 23 °C, with mode, fan and timer controls." data-i18n-attr="alt:projects.roomac.alt" width="540" height="920" loading="lazy" decoding="async">
+          </div>
+          <div class="project__body">
+            <p class="project__kicker" data-i18n="projects.roomac.kicker">Windows app · Cloud integration · MIT</p>
+            <h3>Room AC Control for hOn</h3>
+            <p data-i18n="projects.roomac.body">Controls air conditioners linked to hOn accounts: temperature dial, modes and presets, cloud schedules, temperature history and energy use, with live status from hOn’s cloud events. Saved sign-in details are encrypted with Windows DPAPI, and there is no telemetry. Ships as Setup.exe, MSI or portable ZIP, with signed in-app updates.</p>
+            <ul class="project__stack" aria-label="Built with" data-i18n-attr="aria-label:projects.stackLabel">
+              <li>Python</li>
+              <li>Tkinter</li>
+              <li>pyhOn</li>
+              <li>AWS IoT SDK</li>
+            </ul>
+            <p class="project__note" data-i18n="projects.roomac.note">Independent project, not affiliated with Haier or hOn.</p>
+            <p class="project__links">
+              <a href="https://github.com/LuisBadal0/room-ac-control-hon" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.source">Source on GitHub</span><span class="sr-only"> (Room AC Control for hOn)</span></a>
+              <a href="https://github.com/LuisBadal0/room-ac-control-hon/releases/latest" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.release">Latest release</span><span class="sr-only"> (Room AC Control for hOn)</span></a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__media">
+            <img src="assets/img/projects/boompilot-popup.png" alt="BoomPilot popup: a tab boosted to 185%, Voice and Bass settings and a list of changed tabs, using sample tabs." data-i18n-attr="alt:projects.boompilot.alt" width="720" height="1140" loading="lazy" decoding="async">
+          </div>
+          <div class="project__body">
+            <p class="project__kicker" data-i18n="projects.boompilot.kicker">Firefox extension · MIT</p>
+            <h3>BoomPilot</h3>
+            <p data-i18n="projects.boompilot.body">Per-tab volume control for Firefox: mute, lower or boost any tab up to 500%, with presets, Voice and Bass effects, and volume remembered per site. Signed by Mozilla and published on Firefox Add-ons; every pull request is tested in a real, headless Firefox.</p>
+            <ul class="project__stack" aria-label="Built with" data-i18n-attr="aria-label:projects.stackLabel">
+              <li>JavaScript</li>
+              <li>WebExtensions</li>
+              <li>Web Audio API</li>
+            </ul>
+            <p class="project__links">
+              <a href="https://github.com/LuisBadal0/BoomPilot" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.source">Source on GitHub</span><span class="sr-only"> (BoomPilot)</span></a>
+              <a href="https://github.com/LuisBadal0/BoomPilot/releases/latest" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.release">Latest release</span><span class="sr-only"> (BoomPilot)</span></a>
+              <a href="https://addons.mozilla.org/firefox/addon/boompilot/" target="_blank" rel="noopener noreferrer">Firefox Add-ons<span class="sr-only"> (BoomPilot)</span></a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__media">
+            <img src="assets/img/projects/calm-home-preview.svg" alt="Calm Home design preview: a large clock above six example app tiles, with Play Store, Settings, All apps and Choose apps buttons." data-i18n-attr="alt:projects.calmhome.alt" width="1920" height="1080" loading="lazy" decoding="async">
+          </div>
+          <div class="project__body">
+            <p class="project__kicker" data-i18n="projects.calmhome.kicker">Android TV launcher · MIT</p>
+            <h3>Mi Box Calm Home</h3>
+            <p data-i18n="projects.calmhome.body">A calm home screen for the Xiaomi Mi Box: a large clock and up to six apps — your most used, or the ones you pick — with no ads, no sponsored rows and no Internet permission. A PowerShell installer sets the box up over ADB, after backing up its settings and writing the steps to undo each change. Based on the open-source TV Detox launcher.</p>
+            <ul class="project__stack" aria-label="Built with" data-i18n-attr="aria-label:projects.stackLabel">
+              <li>Java</li>
+              <li>Android</li>
+              <li>PowerShell</li>
+              <li>ADB</li>
+            </ul>
+            <p class="project__links">
+              <a href="https://github.com/LuisBadal0/mi-box-calm-home" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.source">Source on GitHub</span><span class="sr-only"> (Mi Box Calm Home)</span></a>
+              <a href="https://github.com/LuisBadal0/mi-box-calm-home/releases/latest" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.release">Latest release</span><span class="sr-only"> (Mi Box Calm Home)</span></a>
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section class="section skills" id="skills" aria-labelledby="skills-title">
       <div class="section__head">
-        <p class="eyebrow" data-i18n="skills.eyebrow">03 — Skills</p>
+        <p class="eyebrow" data-i18n="skills.eyebrow">04 — Skills</p>
         <h2 id="skills-title" data-i18n="skills.title">Tools I actually use.</h2>
         <p class="section__intro" data-i18n="skills.intro">Grouped the way the work groups them. No percentage bars. Certification sits with the platform it belongs to.</p>
       </div>
@@ -305,7 +442,7 @@
     <section class="section about" id="about" aria-labelledby="about-title">
       <div class="about__grid">
         <div class="section__head">
-          <p class="eyebrow" data-i18n="about.eyebrow">04 — About</p>
+          <p class="eyebrow" data-i18n="about.eyebrow">05 — About</p>
           <h2 id="about-title" data-i18n="about.title">A connector by trade.</h2>
         </div>
         <div class="about__copy reveal">
@@ -341,7 +478,7 @@
 
     <section class="section credentials" id="credentials" aria-labelledby="cred-title">
       <div class="section__head">
-        <p class="eyebrow" data-i18n="cred.eyebrow">05 — Proof</p>
+        <p class="eyebrow" data-i18n="cred.eyebrow">06 — Proof</p>
         <h2 id="cred-title" data-i18n="cred.title">On the record.</h2>
       </div>
       <div class="cred-row">
@@ -365,7 +502,7 @@
 
     <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="section__head section__head--light">
-        <p class="eyebrow" data-i18n="contact.eyebrow">06 — Contact</p>
+        <p class="eyebrow" data-i18n="contact.eyebrow">07 — Contact</p>
         <h2 id="contact-title" data-i18n="contact.title">If your systems need a diplomat.</h2>
         <p class="section__intro" data-i18n="contact.intro">Recruiters, engineering leads, former colleagues — the inbox is the shortest route.</p>
       </div>
@@ -398,7 +535,7 @@
     <p data-i18n="egg">Five clicks on the mark. You found the other endpoint.</p>
   </div>
 
-  <script defer src="assets/js/script.js?v=1.4.2"></script>
-  <script defer src="assets/js/i18n.js?v=1.4.2"></script>
+  <script defer src="assets/js/script.js?v=1.5.0"></script>
+  <script defer src="assets/js/i18n.js?v=1.5.0"></script>
 </body>
 </html>
