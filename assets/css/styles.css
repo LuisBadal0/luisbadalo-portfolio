@@ -723,6 +723,25 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
   box-shadow: 0 14px 30px -18px rgba(22, 18, 14, 0.55);
 }
 
+/* On phones a whole portrait screenshot would be a thin strip, so each one
+   fills the card's width instead; tall ones are cropped from the top, where
+   every app keeps its main controls. */
+@media (max-width: 600px) {
+  .project__media { aspect-ratio: auto; }
+
+  .project__media img {
+    position: static;
+    display: block;
+    width: 100%;
+    max-width: none;
+    max-height: 15rem;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 0;
+    box-shadow: none;
+  }
+}
+
 .project__body {
   display: flex;
   flex-direction: column;
