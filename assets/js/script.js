@@ -92,7 +92,7 @@
   });
 
   window.addEventListener("resize", () => {
-    if (window.innerWidth > 760) closeNav();
+    if (window.innerWidth > 960) closeNav(); // the mobile nav breakpoint in styles.css
   });
 
   links.forEach((link) => {

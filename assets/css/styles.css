@@ -1190,10 +1190,9 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
   }
 }
 
-/* Mobile nav */
-@media (max-width: 760px) {
-  .header-cta { display: none; }
-
+/* Mobile nav: below 960px the six links (PT-PT is the widest) no longer fit
+   beside the brand and toggles. Keep in step with script.js. */
+@media (max-width: 960px) {
   .nav__toggle { display: inline-flex; flex-direction: column; justify-content: center; }
 
   .nav__list {
@@ -1224,6 +1223,10 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
     font-size: 1rem;
     color: var(--ink);
   }
+}
+
+@media (max-width: 760px) {
+  .header-cta { display: none; }
 
   .hero__facts { grid-template-columns: 1fr; }
 }
