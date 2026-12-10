@@ -40,6 +40,9 @@ Environment variables for the server:
 
 Health check: `GET /health` → `{"status":"ok"}` (`Cache-Control: no-store`)
 
+See [CONTRIBUTING.md](CONTRIBUTING.md) to set up, check and deploy.
+Report security problems privately as described in [SECURITY.md](SECURITY.md).
+
 ## Hosting
 
 Deploys automatically to **GitHub Pages** on every push to `main` (source: `main` branch, root directory, legacy build type).

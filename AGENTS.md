@@ -23,6 +23,27 @@ optional zero-dependency Node server with security headers, also used by the
   (Codex) run the same scripts in `.claude/hooks/`. Before the agent stops they
   run the checks below. There is nothing to install and no formatter;
   `.editorconfig` sets the style.
+- Keep real secrets outside the project folder. The deny rules in
+  `.claude/settings.json` stop Claude's file tools and simple shell reads
+  (`cat`, `head`, `tail`) of secret files, but a script or a search such as
+  `grep -r` can still open them, and Codex has no such rules.
+
+## Verification
+
+- Before saying a change is done, use the `verify` skill
+  (`.claude/skills/verify/SKILL.md`): run the checks, then open the site and
+  use the change as a visitor would. Report what you ran and what it showed in
+  the PR's **Checks** section, including what was not verified.
+- Never say a check passed without running it in this session and showing its
+  output.
+- For a bug, first reproduce it (with a check that fails, or in the browser),
+  then fix it and show it fixed the same way.
+- Never skip a failing check, add sleeps, or retry until it passes. If you
+  cannot find the cause, say so.
+- A change never edits its own checks: do not change `check-csp.js`, CI, hooks
+  or `REVIEW.md` to make it pass. Changes to them get their own PR.
+- After three failed rounds of fixing the same problem, stop and ask the owner.
+- Reviews follow `REVIEW.md`.
 
 ## Commands
 
@@ -31,6 +52,10 @@ optional zero-dependency Node server with security headers, also used by the
 | Run   | `npm run dev` (http://localhost:3000) |
 | Check | `npm run check && node .github/scripts/check-csp.js` |
 | Build | None: the files are served as they are |
+
+## Version files
+
+None: there are no releases. `package.json`'s version is informational.
 
 ## Project rules
 

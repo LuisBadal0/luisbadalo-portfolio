@@ -1,0 +1,43 @@
+name: Bug report
+description: Something on the site does not look or work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove passwords, tokens, account details and other personal data from anything you paste or attach.
+        For security problems, use **Security → Report a vulnerability** instead of an issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Include what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page or link
+      placeholder: e.g. the home page in PT-PT, the 404 page
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Browser and device
+      placeholder: e.g. Firefox 146 on Windows 11, Safari on iPhone 15
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Optional. Remove personal data first.
