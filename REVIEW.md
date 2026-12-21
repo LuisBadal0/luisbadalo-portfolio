@@ -11,31 +11,45 @@ that same pull request is reviewed.
 - Evidence: does **Checks** show the change was run, not only that unit tests
   pass? Say so when it was not.
 - Tests: are new behaviours covered, preferably by a test that uses the feature
-  as a user would? Were any tests weakened, skipped or deleted, and is the
-  reason stated?
+  as a user would? Were any existing tests changed, weakened, skipped or
+  deleted, and does **Checks** say why?
 - Secrets and privacy: no credentials, account data, device identifiers or
   personal data in code, fixtures, logs or screenshots.
 - Scope: one focused change, ready to go live: every merge to `main` is
   published.
 
-## Project rules
+## What failure looks like here
 
-- Nothing private: every file in the repository is published on the site,
+Most serious first. Flag these as **Important**:
+
+- Something private is published: the site serves every file in the repository,
   dotfiles included.
-- A change to `index.html`'s inline script updates its CSP hash in both
-  `server.js` and the CSP `<meta>` tag.
-- EN and PT-PT strings in `assets/js/i18n.js` stay in step.
-- Links and asset paths work under `/luisbadalo-portfolio/` on GitHub Pages.
-- Security headers in `server.js` and the CSP are not loosened without a stated
+- `index.html`'s inline script changes but its CSP hash doesn't, in `server.js`
+  or in the CSP `<meta>` tag, so browsers block the script.
+- A link or asset path doesn't work under `/luisbadalo-portfolio/` on GitHub
+  Pages.
+- EN and PT-PT strings in `assets/js/i18n.js` are out of step.
+- Security headers in `server.js` or the CSP are loosened without a stated
   reason.
 
-## Findings
+## How to report
 
-Tag each finding:
+- Give each finding a file and line and the concrete case that fails: the
+  input, state or steps, and what goes wrong. A guess from a name is not a
+  finding.
+- Tag each finding:
+  - **Important**: must be fixed before merging.
+  - **Nit**: optional improvement. At most three per review.
+  - **Pre-existing**: a problem the change did not introduce. List these
+    separately; they are not the author's.
+- Start the summary with the number of **Important** findings. When there is
+  nothing to fix, say so in one line.
+- Don't repeat a finding that was already answered on the pull request.
 
-- **Important**: must be fixed before merging.
-- **Nit**: optional improvement.
-- **Pre-existing**: a problem the change did not introduce.
+## Skip
+
+- `package.json`'s version: it is informational.
+- Formatting that `.editorconfig` already decides.
 
 ## Review rounds
 

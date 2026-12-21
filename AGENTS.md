@@ -20,9 +20,10 @@ optional zero-dependency Node server with security headers, also used by the
 - Everything in the repository is published on the site, including dotfiles,
   so never add private notes or drafts.
 - Hooks in `.claude/settings.json` (Claude Code) and `.codex/hooks.json`
-  (Codex) run the same scripts in `.claude/hooks/`. Before the agent stops they
-  run the checks below. There is nothing to install and no formatter;
-  `.editorconfig` sets the style.
+  (Codex) run the same scripts in `.claude/hooks/`: they run the checks below
+  before the agent stops with uncommitted changes or commits it hasn't pushed.
+  There is nothing to install and no formatter; `.editorconfig` sets the style.
+  Reading secrets and force-pushing are denied in `.claude/settings.json`.
 - Keep real secrets outside the project folder. The deny rules in
   `.claude/settings.json` stop Claude's file tools and simple shell reads
   (`cat`, `head`, `tail`) of secret files, but a script or a search such as
@@ -40,10 +41,16 @@ optional zero-dependency Node server with security headers, also used by the
   then fix it and show it fixed the same way.
 - Never skip a failing check, add sleeps, or retry until it passes. If you
   cannot find the cause, say so.
-- A change never edits its own checks: do not change `check-csp.js`, CI, hooks
-  or `REVIEW.md` to make it pass. Changes to them get their own PR.
+- A change never loosens its own checks: don't weaken, skip or delete tests or
+  `check-csp.js`, or change CI, hooks or `REVIEW.md`, to make it pass. Changes to
+  CI, hooks and `REVIEW.md` get their own PR. New tests for the change belong in
+  the same PR, and so do updates to tests or `check-csp.js` for behaviour it
+  changes on purpose; **Checks** says why each existing one changed.
 - After three failed rounds of fixing the same problem, stop and ask the owner.
-- Reviews follow `REVIEW.md`.
+- Reviews follow `REVIEW.md`. Before opening a pull request, review the diff
+  with fresh context (`/code-review high`, plus `/security-review` when it
+  touches `server.js`, the CSP or CI). Fix each finding, or say in **Checks** why
+  it stays.
 
 ## Commands
 

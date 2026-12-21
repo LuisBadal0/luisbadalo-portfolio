@@ -30,23 +30,24 @@ tag use.
 Before opening a pull request, run the change as a visitor would and write
 what you ran and saw in **Checks**. For agents this is the `verify` skill in
 `.claude/skills/verify/`. Of the scripts in `.claude/hooks/`, only the one
-that runs when the agent stops does something here (there is nothing to install
-and no formatter): when the agent finishes with uncommitted changes, it runs
-the checks above and sends the agent back to fix failures. Claude Code runs the
-scripts from `.claude/settings.json` and Codex from `.codex/hooks.json`. Codex
-asks you to trust the project's hooks the first time, and again after they
-change (`/hooks`). On Windows both run the scripts with Git Bash, which must be
+that runs when the agent stops does something here (there is nothing to
+install): when the agent finishes with uncommitted changes or commits it hasn't
+pushed, it runs the checks above and sends the agent back to fix failures (CI
+checks what is pushed, once it has a pull request). Claude Code runs the scripts
+from `.claude/settings.json` and Codex from `.codex/hooks.json`. Codex asks you
+to trust the project's hooks the first time, and again after they change
+(`/hooks`). On Windows both run the scripts with Git Bash, which must be
 installed. `bash .claude/hooks/test-hooks.sh` tests the scripts. Reviews follow
-[REVIEW.md](REVIEW.md); change it, tests, CI or hooks in their own pull
-request.
+[REVIEW.md](REVIEW.md); change it, CI or hooks in their own pull request. Tests
+for a change go in the same pull request as the change.
 
 ## Branches and pull requests
 
 - Branch from `main`: `feature/<name>`, `fix/<name>`, `chore/<name>` or
   `docs/<name>`, lowercase and hyphenated. One focused change per branch.
-- Open a pull request and fill in the template: **Changes**, **Checks** and
-  **Version**. CI must pass. Pull requests are squash-merged and the branch
-  is deleted.
+- Open a pull request and fill in the template: **Changes**, **Checks**
+  (including the risk and how to undo the change) and **Version**. CI must
+  pass. Pull requests are squash-merged and the branch is deleted.
 - Every merge to `main` goes live on GitHub Pages, so `main` must always be
   ready to publish.
 
