@@ -40,6 +40,9 @@ Environment variables for the server:
 
 Health check: `GET /health` → `{"status":"ok"}` (`Cache-Control: no-store`)
 
+See [CONTRIBUTING.md](CONTRIBUTING.md) to set up, check and deploy.
+Report security problems privately as described in [SECURITY.md](SECURITY.md).
+
 ## Hosting
 
 Deploys automatically to **GitHub Pages** on every push to `main` (source: `main` branch, root directory, legacy build type).
@@ -69,7 +72,9 @@ server.js                   — optional static server (hardened)
 Dockerfile                  — node:22-alpine, healthcheck on /health
 .github/workflows/ci.yml    — syntax, CSP hash and agent hook checks on push/PR
 .github/scripts/check-csp.js — CSP hash must match the inline script
-.claude/, .codex/           — agent settings and hooks (AGENTS.md has the rules)
+.github/ISSUE_TEMPLATE/     — bug report and feature request forms
+.claude/, .codex/           — agent settings, hooks and the verify skill (AGENTS.md has the rules)
+CONTRIBUTING.md, REVIEW.md  — how to contribute, and what reviews check
 ```
 
 ## Security headers (server)
