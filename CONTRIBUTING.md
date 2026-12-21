@@ -14,7 +14,8 @@ the site has no dependencies; there is no build step.
 - The server's environment variables: `PORT` (default `3000`), `HOST`
   (default `0.0.0.0`), and `NODE_ENV=production` enables
   `Strict-Transport-Security`.
-- The server is ready when `GET /health` answers `{"status":"ok"}`.
+- The server is ready when it logs its address. If it logs `EADDRINUSE`,
+  another program is using the port: set `PORT` to a free one.
 
 ## Test
 

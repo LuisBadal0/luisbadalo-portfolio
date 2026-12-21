@@ -40,6 +40,7 @@ target/
 credentials*.json
 tokens*.json
 private/
+secrets/
 *.tmp
 .cache/
 *.lnk

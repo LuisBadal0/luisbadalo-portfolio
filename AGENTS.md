@@ -23,7 +23,7 @@ optional zero-dependency Node server with security headers, also used by the
   (Codex) run the same scripts in `.claude/hooks/`: they run the checks below
   before the agent stops with uncommitted changes or commits it hasn't pushed.
   There is nothing to install and no formatter; `.editorconfig` sets the style.
-  Reading secrets and force-pushing are denied in `.claude/settings.json`.
+  `.claude/settings.json` also denies Claude the usual ways of force-pushing.
 - Keep real secrets outside the project folder. The deny rules in
   `.claude/settings.json` stop Claude's file tools and simple shell reads
   (`cat`, `head`, `tail`) of secret files, but a script or a search such as

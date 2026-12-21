@@ -20,20 +20,21 @@ failures before going further.
 `npm run dev` starts the server with auto-restart (`npm start` without). Open
 http://localhost:3000, or http://localhost:3000/luisbadalo-portfolio/ to mirror
 the GitHub Pages path. The server is ready when it logs
-`Portfolio (Grok) · serving http://<HOST>:<PORT>`, or when `GET /health`
-answers `{"status":"ok"}`. There is nothing to install: the site has no
-dependencies.
+`Portfolio (Grok) · serving http://<HOST>:<PORT>`. Don't rely on `GET /health`
+alone: a server started from another checkout answers it too. If the log says
+`EADDRINUSE`, set the `PORT` environment variable to a free port. There is
+nothing to install: the site has no dependencies.
 
 ## 3. Use the change
 
-Drive the site in a browser. List the main visitor flows as
-"do this → expect that", so they double as the grading rubric:
+Drive the site in a browser. The main visitor flows, as
+"do this → expect that":
 
 - Click the language toggle (`#lang-toggle`, the EN/PT button in the header) →
-  all strings switch between EN and PT-PT, the button label follows the other
-  language, the choice persists in `localStorage` after a reload, and the CV
-  download link follows the language (`cv/luis_badalo_cv_EN.pdf` /
-  `cv/luis_badalo_cv_PT.pdf`).
+  all strings switch between EN and PT-PT, the button shows the current language
+  and its `aria-label` names the other one, the choice persists in
+  `localStorage` after a reload, and the CV download link follows the language
+  (`cv/luis_badalo_cv_EN.pdf` / `cv/luis_badalo_cv_PT.pdf`).
 - Click the theme toggle (`#theme-toggle`, in the header) →
   the page switches between light and dark, and the choice persists after a
   reload.
