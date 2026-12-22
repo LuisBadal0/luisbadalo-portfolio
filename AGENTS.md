@@ -47,10 +47,13 @@ optional zero-dependency Node server with security headers, also used by the
   the same PR, and so do updates to tests or `check-csp.js` for behaviour it
   changes on purpose; **Checks** says why each existing one changed.
 - After three failed rounds of fixing the same problem, stop and ask the owner.
-- Reviews follow `REVIEW.md`. Before opening a pull request, review the diff
-  with fresh context (`/code-review high`, plus `/security-review` when it
-  touches `server.js`, the CSP or CI). Fix each finding, or say in **Checks** why
-  it stays.
+- Reviews follow `REVIEW.md`. Before opening a pull request that changes logic in
+  code, CI, hooks or scripts, run `/code-review high` once, on the finished diff,
+  plus `/security-review` when it touches `server.js`, the CSP or CI. Fix each
+  finding, or say in **Checks** why it stays, then rerun the checks. Review again
+  only when a fix changed the approach.
+- Don't review documentation, text, version bumps or files copied unchanged from
+  the project template. Say in **Checks** that the review was skipped, and why.
 
 ## Commands
 
